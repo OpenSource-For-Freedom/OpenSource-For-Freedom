@@ -42,10 +42,6 @@ I hunt vulnerabilities and malicious code in the open-source supply chain, then 
 
 <br/>
 
-<a href="https://opensourcemalware.com/my-submissions"><img src="assets/osm-reports.png" alt="OpenSourceMalware: view my threat reports" width="100%"/></a>
-
-<a href="https://opensourcemalware.com/my-submissions"><b>opensourcemalware.com/my-submissions</b></a>
-
 </div>
 
 ## `// T00ls`
